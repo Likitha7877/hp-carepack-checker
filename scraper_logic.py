@@ -961,7 +961,7 @@ product_title_mapping = {
   },
     "U9EF4E": {
     "title": "HP 200/300 Series 4 years Additional Warranty Extension with ADP (1 BW)",
-    "price": "19000",
+    "price": "18500",
     "image": "https://i0.wp.com/arminfoserve.com/wp-content/uploads/2026/01/4HW.png",
     "coverage":"in-warranty",
     "duration":"5 year"
@@ -1499,7 +1499,7 @@ product_title_mapping = {
    
   "U9BA7E": {
     "title": "HP 200/300 Series 2 years Additional Warranty Extension",
-    "price": "6300",
+    "price": "6500",
     "image": "https://arminfoserve.com/wp-content/uploads/2024/01/2HW.png",
     "tag":"Essentials",
     "coverage":"in-warranty",
@@ -1524,7 +1524,7 @@ product_title_mapping = {
   },
   "U9EE8E": {
     "title": "HP 200/300 Series 4 years Additional Warranty Extension",
-    "price": "10750",
+    "price": "13500",
     "image": "https://arminfoserve.com/wp-content/uploads/2026/01/4HW.png",
     "duration":"5 year",
     "coverage":"in-warranty"
@@ -1532,7 +1532,7 @@ product_title_mapping = {
   },
   "U9EF3E": {
     "title": "HP 200/300 Series 3 years Additional Warranty Extension with ADP",
-    "price": "14000",
+    "price": "14500",
     "image": "https://arminfoserve.com/wp-content/uploads/2026/01/4HW.png",
     "duration":"5 year",
     "coverage":"in-warranty"
@@ -1540,7 +1540,7 @@ product_title_mapping = {
   },
   "U9EE7E": {
     "title": "HP 200/300 Series 3 years Additional Warranty Extension",
-    "price": "8500",
+    "price": "10500",
     "image": "https://arminfoserve.com/wp-content/uploads/2026/01/4HW.png",
     "duration":"5 year",
     "coverage":"in-warranty"
