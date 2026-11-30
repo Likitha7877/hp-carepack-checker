@@ -1288,23 +1288,40 @@ window.addEventListener("message", function (event) {
 
          ///////////////////////////////////////////////////////////////////////////////
 // 🔵 REQUIRED — Add this at TOP to enable auto-run correctly
-///////////////////////////////////////////////////////////////////////////////
 let serialAlreadyProcessed = false;
 
-
-///////////////////////////////////////////////////////////////////////////////
-// 🔵 STEP 4 — RECEIVE SERIAL FROM WORDPRESS & AUTO-SUBMIT
-///////////////////////////////////////////////////////////////////////////////
 window.addEventListener("message", function (event) {
 
-    if (event.data.serial && !serialAlreadyProcessed) {
+    // Allow messages only from WordPress
+    const allowedOrigins = [
+        "https://arminfoserve.com",
+        "https://www.arminfoserve.com"
+    ];
+
+    if (!allowedOrigins.includes(event.origin)) return;
+    if (event.source !== window.parent) return;
+
+    if (event.data?.serial && !serialAlreadyProcessed) {
+
         serialAlreadyProcessed = true;
 
         const serial = event.data.serial;
+        const productNumber = event.data.productNumber || "";
 
-        const input = document.getElementById("serial");
-        if (input) input.value = serial;
+        const serialInput = document.getElementById("serial");
+        const productInput = document.getElementById("product");
 
+        // Automatically fill serial number
+        if (serialInput) {
+            serialInput.value = serial;
+        }
+
+        // Automatically fill product number
+        if (productInput) {
+            productInput.value = productNumber;
+        }
+
+        // Automatically submit warranty check
         if (typeof submitForm === "function") {
             submitForm({ preventDefault: () => {} });
         }
