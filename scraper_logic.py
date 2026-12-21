@@ -896,7 +896,7 @@ product_page_mapping = {
     "U10NFE":"hp-all-in-one-business-pc-4-years-additional-warranty-extension-1-year-base-warranty/",
     "U10N3E":"hp-pro-2xx-4xx-dt-2-years-additional-warranty-1-year-base-warranty/",
     "U10N2PE":"hp-prodesk-1-year-pw/",
-    "U86DVE": "hp-probook-g11-laptop-2-years-additional-warranty-extension-1-year-factory-warranty/",
+    "U86DVE": "u86dve-hp-probook-g11-laptop-2-years-additional-warranty-extension-1-year-factory-warranty/",
     "U86E0E":"u86e0e-hp-probook-g11-laptop-4-years-additional-warranty-extension-with-accidental-damage-protection-1-year-base-warranty/",
     "U86E7E":"hp-probook-g11-laptop-2-years-additional-warranty-with-global-coverage-1-year-factory-warranty/",
     "U38B3B":"hp-envy-omen-battery-replacement-only/",
