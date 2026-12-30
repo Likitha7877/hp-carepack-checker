@@ -809,8 +809,8 @@ product_page_mapping = {
     # "UA055E" : "ua055e-hp-envy-pavilion-victus-by-hp-omen-by-hp-pro-desktop-2-years-additional-warranty",
     # "UA055E": "ua055e-hp-envy-pavilion-victus-by-hp-omen-by-hp-pro-desktop-2-years-additional-warranty",
     "UN062PE": "un062pe-hp-envy-omen-desktop-all-in-one-1-year-post-warranty",
-    "U11BWE": "u11bwe-hp-all-in-one-business-pc-2-years-additional-warranty-extension-with-defective-media-retention-3-year-base-warranty/",
-    "U11BTE": "u11bte-hp-desktop-3-year-defective-media-retention-on-factory-warranty/",
+    # "U11BWE": "u11bwe-hp-all-in-one-business-pc-2-years-additional-warranty-extension-with-defective-media-retention-3-year-base-warranty/",
+    # "U11BTE": "u11bte-hp-desktop-3-year-defective-media-retention-on-factory-warranty/",
     # "UA055E": "ua055e-hp-envy-pavilion-victus-by-hp-omen-by-hp-pro-desktop-2-years-additional-warranty",
     "UA055E":"ua055e-hp-envy-pavilion-victus-by-hp-omen-by-hp-pro-desktop-2-years-additional-warranty",
     "UN062PE" : "un062pe-hp-envy-omen-desktop-all-in-one-1-year-post-warranty",
@@ -1750,7 +1750,7 @@ product_title_mapping = {
 
   "UK724E": {
     "title": "HP ProBook 4XX Factory Warranty ADP Add-on (1 year)",
-    "price": "7500",
+    "price": "5500",
     "image": "https://i0.wp.com/arminfoserve.com/wp-content/uploads/2025/08/1ADP.png" ,
     "coverage":"in-warranty",
     "duration":"1 year"
@@ -2227,20 +2227,20 @@ product_title_mapping = {
     "duration":"1 year"
   },
    #HP Business Desktop
-   "U11BWE": {
-    "title": "HP Desktop 2 Years Additional Warranty Extension with DMR (3 Year Factory Warranty)",
-    "price": "7500",
-    "image": "https://i0.wp.com/arminfoserve.com/wp-content/uploads/2025/12/2HWDMR.png?fit=591%2C591&ssl=1",
-    "coverage":"in-warranty",
-    "duration":"5 year"
-  },
-   "U11BTE": {
-    "title": "HP Desktop 3 year Defective Media Retention on Factory Warranty",
-    "price": "5500",
-    "image": "https://i0.wp.com/arminfoserve.com/wp-content/uploads/2024/07/3-DMR.png?fit=591%2C591&ssl=1",
-    "coverage":"in-warranty",
-    "duration":"3 year"
-  },
+#    "U11BWE": {
+#     "title": "HP Desktop 2 Years Additional Warranty Extension with DMR (3 Year Factory Warranty)",
+#     "price": "7500",
+#     "image": "https://i0.wp.com/arminfoserve.com/wp-content/uploads/2025/12/2HWDMR.png?fit=591%2C591&ssl=1",
+#     "coverage":"in-warranty",
+#     "duration":"5 year"
+#   },
+#    "U11BTE": {
+#     "title": "HP Desktop 3 year Defective Media Retention on Factory Warranty",
+#     "price": "5500",
+#     "image": "https://i0.wp.com/arminfoserve.com/wp-content/uploads/2024/07/3-DMR.png?fit=591%2C591&ssl=1",
+#     "coverage":"in-warranty",
+#     "duration":"3 year"
+#   },
    #TFT Monitor
     "U4925PE": {
     "title": "TFT Monitor 1-year Post Warranty",
